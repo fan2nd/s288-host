@@ -3,10 +3,10 @@ name = "s288-host"
 default_platform = "desktop"
 
 [web.app]
-title = "UNITREE S288"
+title = "S288Host"
 
 [desktop]
-window_title = "UNITREE S288"
+window_title = "S288Host"
 window_width = 1440
 window_height = 900
 resizable = true

@@ -3,6 +3,10 @@ name = "s288-host"
 version = "0.1.0"
 edition = "2021"
 
+[package.metadata.bundle]
+name = "S288Host"
+identifier = "com.fan2nd.s288-host"
+
 [dependencies]
 dioxus = { version = "0.6.3", features = ["desktop"] }
 serialport = "4.7.3"
